@@ -1,0 +1,3 @@
+# Platypuss APIs
+
+This section of the wiki is for documentation on how Platypuss clients and servers should interact with each other, as well as the authentication server. If you're not developing your own client or server / server mod this area of the wiki is probably not for you, and you might be more interested in the [home page](https://github.com/kettle-7/platypuss/wiki) or [getting started](https://github.com/kettle-7/platypuss/wiki/gettingstarted) page.
