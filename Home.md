@@ -1,3 +1,1 @@
-Nice, you found the wiki!
-
-Unfortunately you found it before I finished writing this page, so maybe go see something else for now and when you're done maybe I will be too.
+Hi, this is the wiki for Platypuss, if a link on the website sent you here you're probably after the [Getting Started](https://github.com/kettle-7/wiki/Getting-Started) page.
