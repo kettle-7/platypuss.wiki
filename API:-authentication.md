@@ -2,6 +2,8 @@ The authentication server is best accessed at <https://platypuss.net>, although 
 
 ## Logging In
 
+### `/login`
+
 Creating an account and signing in is handled by way of an HTTP POST request to <https://platypuss.net/login>, with the body of the request a JSON representation of an object with these properties:
 
 - `createNew`: boolean, false if we're logging into an existing account, true if we're trying to create a new one.
